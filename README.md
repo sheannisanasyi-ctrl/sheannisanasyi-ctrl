@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Hello,%20I'm%20Sheannisa!&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%9C%A8%20a%20first-semester%20student%20%C2%B7%20learning%20one%20line%20of%20code%20at%20a%20time%20%E2%9C%A8&descSize=16&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F8C8DC&height=220&section=header&text=Hello,%20I'm%20Sheannisa!&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%9C%A8%20a%20first-semester%20student%20%C2%B7%20learning%20one%20line%20of%20code%20at%20a%20time%20%E2%9C%A8&descSize=16&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=F4A6B7&center=true&vCenter=true&width=520&lines=Welcome+to+my+little+corner+%F0%9F%8C%B8;Student+%7C+Python+learner+%F0%9F%90%8D;Still+growing%2C+still+learning+%F0%9F%8C%B1;Be+kind+to+yourself%2C+it's+okay+to+start+small+%F0%9F%92%97" alt="Typing SVG" />
@@ -58,12 +58,13 @@ Sheannisa().say_hi()
 
 ---
 
-### 📊 My GitHub Stats
+### 🎀 Little Things I Love
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sheannisanasyi-ctrl&show_icons=true&hide_border=false&bg_color=FFF5F7&title_color=F4A6B7&text_color=7A6A6A&icon_color=F7C59F&border_color=F8D7DA&border_radius=15" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheannisanasyi-ctrl&layout=compact&bg_color=FFF5F7&title_color=F4A6B7&text_color=7A6A6A&border_color=F8D7DA&border_radius=15" />
+| 🐱 | 🍓 | 🌸 | 🎧 | 📚 |
+|:---:|:---:|:---:|:---:|:---:|
+| cats | sweet treats | pastel colors | good music | learning new things |
 
 </div>
 
@@ -79,6 +80,6 @@ Sheannisa().say_hi()
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F8C8DC&height=120&section=footer" width="100%"/>
 
 </div>
