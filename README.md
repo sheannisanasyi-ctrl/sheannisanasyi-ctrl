@@ -61,9 +61,9 @@ Sheannisa().say_hi()
 
 <div align="center">
 
-| 🐱 | 🍓 | 🌸 | 🎧 | 📚 |
-|:---:|:---:|:---:|:---:|:---:|
-| cats | sweet treats | pastel colors | good music | learning new things |
+| 🐱 | 🌶️ | 🍓 | 🌸 | 🎧 | 📚 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| cats | spicy food | sweet treats | pastel colors | good music | learning new things |
 
 </div>
 
