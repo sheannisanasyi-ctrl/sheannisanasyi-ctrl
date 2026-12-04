@@ -22,6 +22,7 @@ class Sheannisa:
     def __init__(self):
         self.name = "Sheannisa Nada Firdausyi"
         self.status = "Student, semester 1 🎓"
+        self.university = "Mulawarman University 🏫"
         self.currently_learning = ["Python 🐍", "Git & GitHub 🐙", "Algorithm & Programming 💡"]
         self.fun_fact = "I love cute things, cats, and pastel colors 🐱🎀"
         self.motto = "Small steps are still progress ✨"
